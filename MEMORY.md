@@ -28,3 +28,8 @@
 - Removed entire `mcp` key from `~/.config/opencode/opencode.json` (kept permission, plugin, provider, tools)
 - Deleted `~/.config/mcp-registry.json` (fully superseded by canonical registry)
 - All 46 switchboard tests pass with new default path
+
+- 2026-12-31: Retired mcp-registry and archived the repo.
+  - Its only consumer was mcp-switchboard, which is retired.
+  - Each server moved to local scope in the projects that use it (Beeper, Bitwig, Foundry, Power BI).
+  - `~/.config/mcp/servers.json` was renamed to `servers.json.retired-2026-12-31`.
