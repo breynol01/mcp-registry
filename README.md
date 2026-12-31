@@ -1,5 +1,7 @@
 # mcp-registry
 
+> **Retired 2026-12-31.** Its only consumer was mcp-switchboard, which is retired. MCP servers are now registered per project in Claude Code (`claude mcp add -s local`).
+
 Canonical MCP server registry — a shared library and CLI for managing [Model Context Protocol](https://modelcontextprotocol.io/) server configurations.
 
 ## What it does
